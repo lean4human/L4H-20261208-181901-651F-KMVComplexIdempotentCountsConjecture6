@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The interval is empty for n=0. Both endpoints are included for n≥1.",
+      "clause": "dimension-and-count-range",
+      "conclusion": "The required algebra can depend on n and m.",
+      "definitions": "The lower bound allows m to be identified with a natural number. The upper bound is the natural power 2^n.",
+      "dependencies": "Survey §2.3, conjecture statement, printed p. 28 and HTML MathML.",
+      "hypotheses": "Both bounds apply to each pair before its witness is chosen.",
+      "nonvacuity": "At n=1 the admissible value is m=2, witnessed by usual complex multiplication.",
+      "quantifiers": "For every positive integer n and every integer m satisfying both inclusive bounds.",
+      "scope_and_credit": "The source is Conjecture 6 of Kaygorodov, Martín González and Viruel.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No unit, associativity, or graph connectivity is required.",
+      "clause": "natural-basis-and-perfection",
+      "conclusion": "The selected table represents a perfect complex evolution algebra of dimension n. Conversely any such algebra gives a witness matrix by choosing a natural basis.",
+      "definitions": "Row i is the coordinate vector of e_i squared. Distinct natural basis vectors multiply to zero, and extension by bilinearity gives the whole algebra on the coordinate space.",
+      "dependencies": "Survey §1.1, natural basis, perfect algebra, equation (1) and Example 1.",
+      "hypotheses": "Every product is in the span of these rows and each row is a product. Thus the rows span precisely when the structure determinant is nonzero.",
+      "nonvacuity": "The identity matrix works for the full count 2^n in each dimension.",
+      "quantifiers": "For each admissible pair there exists one complex square matrix of size n.",
+      "scope_and_credit": "The natural-basis and matrix conventions are those stated in the survey.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero satisfies all equations and contributes one element. Repeated roots of the equations contribute just one vector.",
+      "clause": "distinct-idempotents-and-zero",
+      "conclusion": "There are exactly m distinct complex idempotents, counting the zero vector.",
+      "definitions": "Coordinate j of the square is the sum over i of M i j times x_i squared, as in equation (1). Nat.card counts subtype elements, which are distinct vectors.",
+      "dependencies": "Survey equation (1), the Conjecture 6 source note, and Mathlib Nat.card_eq_zero_of_infinite.",
+      "hypotheses": "The quantified matrix is perfect. The required cardinal is at least two, so the zero value Nat.card assigns to an infinite type cannot satisfy the target.",
+      "nonvacuity": "The n=2 structure table in the source note has two distinct solutions despite nontrivial multiplicity at its nonzero solution.",
+      "quantifiers": "The subtype consists of every complex vector satisfying the equation at every coordinate. The target equates its cardinality to m.",
+      "scope_and_credit": "The count is the distinct complex point count as stipulated by the authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one-dimensional table [1] already realizes the endpoint. The per-dimension assertion is read in the positive-dimensional setting of the conjecture.",
+      "clause": "unique-nonzero-idempotent",
+      "conclusion": "There is an n-dimensional perfect complex evolution algebra with exactly one nonzero idempotent in every positive dimension.",
+      "definitions": "Removing the one zero vector from a two-element idempotent subtype leaves exactly one nonzero vector.",
+      "dependencies": "Second sentence and source note of Conjecture 6.",
+      "hypotheses": "For n≥1 the integer two satisfies both bounds.",
+      "nonvacuity": "The two-dimensional endpoint witness in the source note has rows (3/4,1/4) and (1/4,3/4).",
+      "quantifiers": "For every n≥1, substitute m=2 into the main universally quantified statement.",
+      "scope_and_credit": "The sentence is the m=2 corollary of the same conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "95d7e4c48b0bad7b7af22f105dd02b30ff41e823e0444e6766c81ab7151840c9",
+  "repository": "lean4human/L4H-20261208-181901-651F-KMVComplexIdempotentCountsConjecture6",
+  "reviewer_operation": "site-review-JJp6XL6o1rsDYeHzXJ94GUGIqp0wgc_v1ZEuoUUok7Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean file jointly preserve the full positive-dimensional complex realization assertion, its two inclusive bounds, perfection and distinct idempotent count including zero. The natural-basis matrix representation works in both directions, and the last sentence follows at m=2. The arXiv source gives this as Conjecture 6 and states the established low-dimensional cases separately.",
+  "source_digest": "1da64cbce21ab22851ab098b30d5b274922bcc979aaa04292bed44e29774ca7f",
+  "target_id": "proposition"
+}
