@@ -9,5 +9,35 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-181901-651F-KMVComplexIdempotentCountsConjecture6",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ and every integer $m$ with $2\\le m\\le 2^n$, there exists a perfect $n$-dimensional complex evolution algebra $A$ with exactly $m$ distinct elements $x$ satisfying $x^2=x$, including $0$. In particular, taking $m=2$ requires an algebra with exactly one nonzero idempotent in each positive dimension.",
+          "title": "Numbers of idempotents in perfect complex evolution algebras (Kaygorodov–Martín González–Viruel, Conjecture 6)",
+          "value": "An affirmative answer would determine the full spectrum of distinct idempotent counts for every positive dimension. Its lower endpoint asks whether the whole nonzero part of the idempotent scheme can be supported at a single complex point."
+        },
+        "zh": {
+          "statement": "对任意正整数 $n$ 和任意满足 $2\\le m\\le 2^n$ 的整数 $m$，存在一个 $n$ 维完美复演化代数 $A$，使得恰有 $m$ 个不同的元素 $x$ 满足 $x^2=x$，其中包括 $0$。特别地，取 $m=2$ 即要求在每个正维数都存在恰有一个非零幂等元的代数。",
+          "title": "完美复演化代数的幂等元个数（Kaygorodov–Martín González–Viruel 猜想 6）",
+          "value": "若猜想成立，就能确定每个正维数下不同幂等元个数的全部可能值。区间下端对应的问题是，幂等元概形的整个非零部分能否支撑在一个复数点上。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2610.22248v1, §2.3, Conjecture 6 (Numbers of complex idempotents), p. 28, and §1.1, p. 3.",
+        "path": "README.md",
+        "prior_credit": "Kaygorodov, Martín González and Viruel give the complex cases in dimensions one and two in the note to Conjecture 6 and the maximum count in all dimensions in Example 1. Their Theorem 17 proves the analogous realization statement over real closed fields. The complex upper bound follows from the idempotent scheme length in §2.1.4, and García-Martínez and Pérez-Rodríguez give the lower bound of two (including zero) via the nonzero existence result in their Theorem 3.5. The conjecture asks for realization of each count over the complex field.",
+        "revision": "0b2d6a755b1da288c2d347292bdeb40f0ca3f0a8",
+        "sha256": "1da64cbce21ab22851ab098b30d5b274922bcc979aaa04292bed44e29774ca7f"
+      },
+      "state": "preparing",
+      "target_digest": "d8c09f9157b47bf98bb054dabba60338452a85fa9988744e5114bea2e0b1c41f"
+    }
+  }
 }
