@@ -24,6 +24,30 @@
           "value": "若猜想成立，就能确定每个正维数下不同幂等元个数的全部可能值。区间下端对应的问题是，幂等元概形的整个非零部分能否支撑在一个复数点上。"
         }
       },
+      "review": {
+        "boundary_cases": "There is no admissible count at n=0. At positive n both endpoints are included. Zero is always an idempotent.",
+        "correspondence": {
+          "conclusion": "Each admissible pair has an invertible structure matrix whose idempotent subtype has cardinality m.",
+          "correspondence": "A natural basis identifies the algebra with the space of functions Fin n → ℂ. Bilinear extension of the table and the choice of basis give both directions of the matrix representation. The determinant detects perfection and the subtype predicate is exactly equation (1).",
+          "definitions": "A complex evolution algebra has a basis $e_1,\\ldots,e_n$ of its complex vector space with $e_ie_j=0$ for $i\\ne j$. The product is bilinear and is specified by $e_i^2=\\sum_{j=1}^n\\omega_{ij}e_j$. Perfect means that the span of all products equals $A$, equivalently $\\det(\\omega_{ij})\\ne0$.",
+          "hypotheses": "The field is ℂ. The dimension is positive and the desired count lies between 2 and 2^n inclusive.",
+          "reviewer": "site-review-JJp6XL6o1rsDYeHzXJ94GUGIqp0wgc_v1ZEuoUUok7Q",
+          "scope": "Complete Conjecture 6. The unique-nonzero sentence follows by setting m=2. Theorem 17 counts points over a real closed field and Theorem 18(1) gives nonzero existence.",
+          "source_statement": "For every positive integer $n$ and every integer $m$ with $2\\le m\\le 2^n$, there exists a perfect $n$-dimensional complex evolution algebra $A$ with exactly $m$ distinct elements $x$ satisfying $x^2=x$, including $0$. In particular, taking $m=2$ requires an algebra with exactly one nonzero idempotent in each positive dimension."
+        },
+        "dependencies": "Survey arXiv:2610.22248v1, §1.1 and §2.3, Conjecture 6. The Lean file uses the pinned Mathlib complex field, determinant and finite-cardinal definitions.",
+        "domains": "Natural dimensions and admissible counts, with structure constants and idempotent-vector coordinates in ℂ.",
+        "evidence": {
+          "audit_sha256": "22fd3d45827fcc2b84755458b33fb39745480c031f1a9c982f9779459a883aee",
+          "owner_pull_request": 1,
+          "proposal_sha256": "95d7e4c48b0bad7b7af22f105dd02b30ff41e823e0444e6766c81ab7151840c9"
+        },
+        "nonvacuity": "Identity tables reach the maximum 2^n. The note supplies the other counts when n≤2.",
+        "preparer": "site-publication-0b2d6a755b1da288c2d347292bdeb40f0ca3f0a8",
+        "reviewer": "site-review-JJp6XL6o1rsDYeHzXJ94GUGIqp0wgc_v1ZEuoUUok7Q",
+        "source_sha256": "1da64cbce21ab22851ab098b30d5b274922bcc979aaa04292bed44e29774ca7f",
+        "target_digest": "d8c09f9157b47bf98bb054dabba60338452a85fa9988744e5114bea2e0b1c41f"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "0b2d6a755b1da288c2d347292bdeb40f0ca3f0a8",
         "sha256": "1da64cbce21ab22851ab098b30d5b274922bcc979aaa04292bed44e29774ca7f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d8c09f9157b47bf98bb054dabba60338452a85fa9988744e5114bea2e0b1c41f"
     }
   }
